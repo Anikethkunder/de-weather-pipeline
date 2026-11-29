@@ -1,16 +1,16 @@
 {
- "run_id": "46268783041",
- "run_url": "https://github.com/Anikethkunder/de-weather-pipeline/actions/runs/46268783041",
+ "run_id": "46314656150",
+ "run_url": "https://github.com/Anikethkunder/de-weather-pipeline/actions/runs/46314656150",
  "trigger": "schedule",
  "fault_injected": "",
- "started_at": "2026-11-29T13:41:30+00:00",
+ "started_at": "2026-11-29T21:53:33+00:00",
  "stages": [
   {
    "name": "extract",
    "rows_out": 6,
    "detail": "6 API calls",
    "status": "success",
-   "duration_s": 0.62
+   "duration_s": 1.25
   },
   {
    "name": "transform",
@@ -31,9 +31,9 @@
    "name": "load",
    "rows_in": 6,
    "rows_out": 6,
-   "detail": "warehouse now 840 rows",
+   "detail": "warehouse now 846 rows",
    "status": "success",
-   "duration_s": 0.0
+   "duration_s": 0.01
   },
   {
    "name": "publish",
@@ -106,13 +106,13 @@
   {
    "check": "freshness",
    "passed": true,
-   "detail": "newest reading is 11 min old"
+   "detail": "newest reading is 8 min old"
   }
  ],
  "error": null,
- "fact_rows": 840,
+ "fact_rows": 846,
  "rows_loaded": 6,
  "status": "success",
- "finished_at": "2026-11-29T13:41:31+00:00",
- "duration_s": 0.62
+ "finished_at": "2026-11-29T21:53:35+00:00",
+ "duration_s": 1.26
 }
