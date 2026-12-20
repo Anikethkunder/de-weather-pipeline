@@ -1,71 +1,71 @@
 {
- "generated_at": "2026-12-20T01:22:25+00:00",
+ "generated_at": "2026-12-20T06:56:29+00:00",
  "cities": [
   {
    "city": "Bengaluru",
-   "observed_at": "2026-12-20T01:15Z",
-   "temp_c": 17.8,
-   "feels_like_c": 18.4,
-   "humidity_pct": 85.0,
+   "observed_at": "2026-12-20T06:45Z",
+   "temp_c": 26.4,
+   "feels_like_c": 26.7,
+   "humidity_pct": 40.0,
    "precip_mm": 0.0,
-   "wind_kmh": 7.4,
+   "wind_kmh": 12.4,
    "condition": "Overcast",
    "comfort": "Pleasant"
   },
   {
    "city": "Chennai",
-   "observed_at": "2026-12-20T01:15Z",
-   "temp_c": 23.9,
-   "feels_like_c": 27.9,
-   "humidity_pct": 90.0,
+   "observed_at": "2026-12-20T06:45Z",
+   "temp_c": 28.6,
+   "feels_like_c": 31.6,
+   "humidity_pct": 63.0,
    "precip_mm": 0.0,
-   "wind_kmh": 7.7,
+   "wind_kmh": 14.5,
    "condition": "Overcast",
    "comfort": "Warm"
   },
   {
    "city": "Delhi",
-   "observed_at": "2026-12-20T01:15Z",
-   "temp_c": 10.8,
-   "feels_like_c": 9.7,
-   "humidity_pct": 88.0,
+   "observed_at": "2026-12-20T06:45Z",
+   "temp_c": 18.9,
+   "feels_like_c": 18.5,
+   "humidity_pct": 58.0,
    "precip_mm": 0.0,
-   "wind_kmh": 5.2,
+   "wind_kmh": 4.4,
    "condition": "Overcast",
-   "comfort": "Cool"
+   "comfort": "Pleasant"
   },
   {
    "city": "Hyderabad",
-   "observed_at": "2026-12-20T01:15Z",
-   "temp_c": 19.4,
-   "feels_like_c": 18.5,
-   "humidity_pct": 54.0,
+   "observed_at": "2026-12-20T06:45Z",
+   "temp_c": 27.8,
+   "feels_like_c": 26.8,
+   "humidity_pct": 24.0,
    "precip_mm": 0.0,
-   "wind_kmh": 6.3,
+   "wind_kmh": 4.8,
    "condition": "Overcast",
    "comfort": "Pleasant"
   },
   {
    "city": "Mangaluru",
-   "observed_at": "2026-12-20T01:15Z",
-   "temp_c": 24.3,
-   "feels_like_c": 25.6,
-   "humidity_pct": 70.0,
+   "observed_at": "2026-12-20T06:45Z",
+   "temp_c": 32.6,
+   "feels_like_c": 33.7,
+   "humidity_pct": 38.0,
    "precip_mm": 0.0,
-   "wind_kmh": 12.1,
+   "wind_kmh": 13.6,
    "condition": "Overcast",
-   "comfort": "Pleasant"
+   "comfort": "Hot"
   },
   {
    "city": "Mumbai",
-   "observed_at": "2026-12-20T01:15Z",
-   "temp_c": 22.0,
-   "feels_like_c": 21.6,
-   "humidity_pct": 53.0,
+   "observed_at": "2026-12-20T06:45Z",
+   "temp_c": 33.0,
+   "feels_like_c": 34.1,
+   "humidity_pct": 29.0,
    "precip_mm": 0.0,
-   "wind_kmh": 7.0,
+   "wind_kmh": 4.9,
    "condition": "Overcast",
-   "comfort": "Pleasant"
+   "comfort": "Hot"
   }
  ]
 }
